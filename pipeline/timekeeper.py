@@ -49,7 +49,7 @@ def gh(path: str, method: str = "GET", body: dict | None = None) -> dict:
     req = urllib.request.Request(f"{API}/repos/{os.environ['GITHUB_REPOSITORY']}/{path}", method=method,
                                  data=json.dumps(body).encode() if body else None, headers={
                                      "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
-                                     "Accept": "application/vnd.github+json", "User-Agent": "stockverse-timekeeper"})
+                                     "Accept": "application/vnd.github+json", "User-Agent": "niftyscope-timekeeper"})
     with urllib.request.urlopen(req, timeout=30) as r:
         raw = r.read()
     return json.loads(raw) if raw else {}
