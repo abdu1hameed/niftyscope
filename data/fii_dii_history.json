@@ -1,0 +1,436 @@
+[
+ {
+  "date": "2026-10-23",
+  "category": "DII",
+  "buy_cr": 19232.31,
+  "sell_cr": 15996.95,
+  "net_cr": 3235.36
+ },
+ {
+  "date": "2026-10-23",
+  "category": "FII",
+  "buy_cr": 14445.54,
+  "sell_cr": 13557.89,
+  "net_cr": 887.65
+ },
+ {
+  "date": "2026-10-28",
+  "category": "DII",
+  "buy_cr": 17240.9,
+  "sell_cr": 16597.55,
+  "net_cr": 643.35
+ },
+ {
+  "date": "2026-10-28",
+  "category": "FII",
+  "buy_cr": 16834.53,
+  "sell_cr": 15962.7,
+  "net_cr": 871.83
+ },
+ {
+  "date": "2026-10-30",
+  "category": "DII",
+  "buy_cr": 16643.55,
+  "sell_cr": 17461.06,
+  "net_cr": -817.51
+ },
+ {
+  "date": "2026-10-30",
+  "category": "FII",
+  "buy_cr": 20564.02,
+  "sell_cr": 16965.48,
+  "net_cr": 3598.54
+ },
+ {
+  "date": "2026-11-02",
+  "category": "DII",
+  "buy_cr": 14988.48,
+  "sell_cr": 15380.68,
+  "net_cr": -392.2
+ },
+ {
+  "date": "2026-11-02",
+  "category": "FII",
+  "buy_cr": 16499.46,
+  "sell_cr": 13384.78,
+  "net_cr": 3114.68
+ },
+ {
+  "date": "2026-11-03",
+  "category": "DII",
+  "buy_cr": 16723.91,
+  "sell_cr": 20402.76,
+  "net_cr": -3678.85
+ },
+ {
+  "date": "2026-11-03",
+  "category": "FII",
+  "buy_cr": 20970.51,
+  "sell_cr": 14133.7,
+  "net_cr": 6836.81
+ },
+ {
+  "date": "2026-11-04",
+  "category": "DII",
+  "buy_cr": 16392.82,
+  "sell_cr": 20105.05,
+  "net_cr": -3712.23
+ },
+ {
+  "date": "2026-11-04",
+  "category": "FII",
+  "buy_cr": 21607.38,
+  "sell_cr": 14323.35,
+  "net_cr": 7284.03
+ },
+ {
+  "date": "2026-11-05",
+  "category": "DII",
+  "buy_cr": 22168.28,
+  "sell_cr": 32612.82,
+  "net_cr": -10444.54
+ },
+ {
+  "date": "2026-11-05",
+  "category": "FII",
+  "buy_cr": 31797.86,
+  "sell_cr": 16823.18,
+  "net_cr": 14974.68
+ },
+ {
+  "date": "2026-11-06",
+  "category": "DII",
+  "buy_cr": 18084.32,
+  "sell_cr": 24053.02,
+  "net_cr": -5968.7
+ },
+ {
+  "date": "2026-11-06",
+  "category": "FII",
+  "buy_cr": 30455.63,
+  "sell_cr": 16705.81,
+  "net_cr": 13749.82
+ },
+ {
+  "date": "2026-11-09",
+  "category": "DII",
+  "buy_cr": 12764.97,
+  "sell_cr": 19937.5,
+  "net_cr": -7172.53
+ },
+ {
+  "date": "2026-11-09",
+  "category": "FII",
+  "buy_cr": 20310.99,
+  "sell_cr": 13098.77,
+  "net_cr": 7212.22
+ },
+ {
+  "date": "2026-11-11",
+  "category": "DII",
+  "buy_cr": 19704.39,
+  "sell_cr": 28138.92,
+  "net_cr": -8434.53
+ },
+ {
+  "date": "2026-11-11",
+  "category": "FII",
+  "buy_cr": 30087.21,
+  "sell_cr": 17523.88,
+  "net_cr": 12563.33
+ },
+ {
+  "date": "2026-11-12",
+  "category": "DII",
+  "buy_cr": 15855.13,
+  "sell_cr": 22186.3,
+  "net_cr": -6331.17
+ },
+ {
+  "date": "2026-11-12",
+  "category": "FII",
+  "buy_cr": 20273.32,
+  "sell_cr": 12442.72,
+  "net_cr": 7830.6
+ },
+ {
+  "date": "2026-11-13",
+  "category": "DII",
+  "buy_cr": 11745.95,
+  "sell_cr": 13999.53,
+  "net_cr": -2253.58
+ },
+ {
+  "date": "2026-11-13",
+  "category": "FII",
+  "buy_cr": 18339.57,
+  "sell_cr": 12603.02,
+  "net_cr": 5736.55
+ },
+ {
+  "date": "2026-11-16",
+  "category": "DII",
+  "buy_cr": 11752.03,
+  "sell_cr": 15271.08,
+  "net_cr": -3519.05
+ },
+ {
+  "date": "2026-11-16",
+  "category": "FII",
+  "buy_cr": 15636.88,
+  "sell_cr": 10772.2,
+  "net_cr": 4864.68
+ },
+ {
+  "date": "2026-11-17",
+  "category": "DII",
+  "buy_cr": 14903.8,
+  "sell_cr": 14706.87,
+  "net_cr": 196.93
+ },
+ {
+  "date": "2026-11-17",
+  "category": "FII",
+  "buy_cr": 19930.98,
+  "sell_cr": 15735.6,
+  "net_cr": 4195.38
+ },
+ {
+  "date": "2026-11-18",
+  "category": "DII",
+  "buy_cr": 14602.25,
+  "sell_cr": 17762.15,
+  "net_cr": -3159.9
+ },
+ {
+  "date": "2026-11-18",
+  "category": "FII",
+  "buy_cr": 17913.16,
+  "sell_cr": 12046.38,
+  "net_cr": 5866.78
+ },
+ {
+  "date": "2026-11-19",
+  "category": "DII",
+  "buy_cr": 17651.5,
+  "sell_cr": 19008.07,
+  "net_cr": -1356.57
+ },
+ {
+  "date": "2026-11-19",
+  "category": "FII",
+  "buy_cr": 20706.95,
+  "sell_cr": 13295.54,
+  "net_cr": 7411.41
+ },
+ {
+  "date": "2026-11-20",
+  "category": "DII",
+  "buy_cr": 18492.63,
+  "sell_cr": 23352.43,
+  "net_cr": -4859.8
+ },
+ {
+  "date": "2026-11-20",
+  "category": "FII",
+  "buy_cr": 23596.4,
+  "sell_cr": 13287.98,
+  "net_cr": 10308.42
+ },
+ {
+  "date": "2026-11-23",
+  "category": "DII",
+  "buy_cr": 16505.75,
+  "sell_cr": 19265.87,
+  "net_cr": -2760.12
+ },
+ {
+  "date": "2026-11-23",
+  "category": "FII",
+  "buy_cr": 23473.67,
+  "sell_cr": 17800.68,
+  "net_cr": 5672.99
+ },
+ {
+  "date": "2026-11-25",
+  "category": "DII",
+  "buy_cr": 22379.82,
+  "sell_cr": 18361.1,
+  "net_cr": 4018.72
+ },
+ {
+  "date": "2026-11-25",
+  "category": "FII",
+  "buy_cr": 24309.87,
+  "sell_cr": 19830.79,
+  "net_cr": 4479.08
+ },
+ {
+  "date": "2026-11-26",
+  "category": "DII",
+  "buy_cr": 24352.87,
+  "sell_cr": 18722.15,
+  "net_cr": 5630.72
+ },
+ {
+  "date": "2026-11-26",
+  "category": "FII",
+  "buy_cr": 17879.74,
+  "sell_cr": 12036.41,
+  "net_cr": 5843.33
+ },
+ {
+  "date": "2026-11-27",
+  "category": "DII",
+  "buy_cr": 17263.65,
+  "sell_cr": 17820.07,
+  "net_cr": -556.42
+ },
+ {
+  "date": "2026-11-27",
+  "category": "FII",
+  "buy_cr": 14259.45,
+  "sell_cr": 12625.12,
+  "net_cr": 1634.33
+ },
+ {
+  "date": "2026-11-30",
+  "category": "DII",
+  "buy_cr": 21393.33,
+  "sell_cr": 23698.88,
+  "net_cr": -2305.55
+ },
+ {
+  "date": "2026-11-30",
+  "category": "FII",
+  "buy_cr": 75861.33,
+  "sell_cr": 69555.96,
+  "net_cr": 6305.37
+ },
+ {
+  "date": "2026-12-01",
+  "category": "DII",
+  "buy_cr": 16116.61,
+  "sell_cr": 16235.97,
+  "net_cr": -119.36
+ },
+ {
+  "date": "2026-12-01",
+  "category": "FII",
+  "buy_cr": 18270.23,
+  "sell_cr": 17666.17,
+  "net_cr": 604.06
+ },
+ {
+  "date": "2026-12-02",
+  "category": "DII",
+  "buy_cr": 17077.29,
+  "sell_cr": 14809.26,
+  "net_cr": 2268.03
+ },
+ {
+  "date": "2026-12-02",
+  "category": "FII",
+  "buy_cr": 18495.01,
+  "sell_cr": 17206.61,
+  "net_cr": 1288.4
+ },
+ {
+  "date": "2026-12-04",
+  "category": "DII",
+  "buy_cr": 16147.01,
+  "sell_cr": 15403.82,
+  "net_cr": 743.19
+ },
+ {
+  "date": "2026-12-04",
+  "category": "FII",
+  "buy_cr": 12452.48,
+  "sell_cr": 12908.79,
+  "net_cr": -456.31
+ },
+ {
+  "date": "2026-12-07",
+  "category": "DII",
+  "buy_cr": 16205.41,
+  "sell_cr": 12860.81,
+  "net_cr": 3344.6
+ },
+ {
+  "date": "2026-12-07",
+  "category": "FII",
+  "buy_cr": 12305.21,
+  "sell_cr": 11621.57,
+  "net_cr": 683.64
+ },
+ {
+  "date": "2026-12-08",
+  "category": "DII",
+  "buy_cr": 30565.22,
+  "sell_cr": 15685.82,
+  "net_cr": 14879.4
+ },
+ {
+  "date": "2026-12-08",
+  "category": "FII",
+  "buy_cr": 18907.62,
+  "sell_cr": 29138.01,
+  "net_cr": -10230.39
+ },
+ {
+  "date": "2026-12-09",
+  "category": "DII",
+  "buy_cr": 14969.54,
+  "sell_cr": 15623.98,
+  "net_cr": -654.44
+ },
+ {
+  "date": "2026-12-09",
+  "category": "FII",
+  "buy_cr": 21051.96,
+  "sell_cr": 17639.73,
+  "net_cr": 3412.23
+ },
+ {
+  "date": "2026-12-10",
+  "category": "DII",
+  "buy_cr": 18962.28,
+  "sell_cr": 15017.89,
+  "net_cr": 3944.39
+ },
+ {
+  "date": "2026-12-10",
+  "category": "FII",
+  "buy_cr": 19896.43,
+  "sell_cr": 14910.87,
+  "net_cr": 4985.56
+ },
+ {
+  "date": "2026-12-11",
+  "category": "DII",
+  "buy_cr": 15314.1,
+  "sell_cr": 14041.78,
+  "net_cr": 1272.32
+ },
+ {
+  "date": "2026-12-11",
+  "category": "FII",
+  "buy_cr": 13120.61,
+  "sell_cr": 13565.06,
+  "net_cr": -444.45
+ },
+ {
+  "date": "2026-12-14",
+  "category": "DII",
+  "buy_cr": 14303.37,
+  "sell_cr": 13491.04,
+  "net_cr": 812.33
+ },
+ {
+  "date": "2026-12-14",
+  "category": "FII",
+  "buy_cr": 15806.22,
+  "sell_cr": 14064.23,
+  "net_cr": 1741.99
+ }
+]
