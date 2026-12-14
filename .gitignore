@@ -1,0 +1,6 @@
+.raw/
+__pycache__/
+.DS_Store
+_site/
+.claude/
+.venv/
