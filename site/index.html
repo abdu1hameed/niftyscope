@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StockVerse — Indian market dashboard</title>
+  <meta name="description" content="Free, self-updating dashboard for the Indian stock market: AI daily brief, FII/DII flows and F&O positioning, breadth, sector rotation, Nifty options and a Nifty 50 heatmap. For learning, not investment advice.">
+  <meta property="og:title" content="StockVerse — daily Indian stock market dashboard">
+  <meta property="og:site_name" content="StockVerse">
+  <meta property="og:description" content="AI daily brief, FII/DII flows, breadth, sector rotation, Nifty options and a Nifty 50 heatmap. Updated every trading day from free public data.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nishok-rajkumar.github.io/market-dashboard/">
+  <meta property="og:image" content="https://nishok-rajkumar.github.io/market-dashboard/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23146c5f'/><path d='M6 22l6-7 5 4 9-11' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <div>
+        <h1>Stock<span class="accent">Verse</span> <span class="muted small">Indian markets, daily</span></h1>
+        <p class="muted small" id="updated">Loading…</p>
+      </div>
+      <div class="controls">
+        <label class="small muted" for="day">Day</label>
+        <select id="day" aria-label="Choose a day"></select>
+        <button id="theme" class="ghost" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </div>
+    <nav class="wrap tabs" aria-label="Sections">
+      <a href="#weekend" id="weekend-tab" hidden>Weekend</a><a href="#brief">Brief</a><a href="#snapshot">Snapshot</a><a href="#heatmap-sec">Heatmap</a><a href="#flows">Flows</a>
+      <a href="#breadth">Breadth</a><a href="#sectors">Sectors</a><a href="#options">Options</a><a href="#swing">Swing</a><a href="#actions">Actions</a><a href="#news">News</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div id="alerts"></div>
+
+    <section id="weekend" hidden>
+      <h2>Weekend edition <span class="muted small" id="wk-meta"></span></h2>
+      <div class="grid-brief">
+        <div class="card">
+          <h3>The week in brief</h3>
+          <p id="wk-summary" class="summary">…</p>
+          <p class="small muted" id="wk-model"></p>
+        </div>
+        <div class="card">
+          <h3>Key news this week</h3>
+          <div id="wk-news" class="wk-news"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h3>IPO watch <span class="muted small">main board, from NSE</span> <button class="info" data-g="ipo" aria-label="Explain IPO terms">i</button>
+          <label class="small muted" style="float:right"><input type="checkbox" id="wk-sme"> show SME IPOs</label></h3>
+        <h4>Open now &amp; coming up</h4>
+        <div id="wk-ipo-live"></div>
+        <h4>Recently listed <span class="muted small" id="wk-ipo-recent-meta"></span></h4>
+        <div id="wk-ipo-recent"></div>
+        <p class="small muted">Facts only, not a rating or a recommendation to apply. Subscription = how many times each
+          investor group bid for the shares on offer. Read the company's red herring prospectus (RHP) before deciding anything.</p>
+      </div>
+    </section>
+
+    <div class="grid-brief">
+      <section id="brief" class="card">
+        <h2>Today's brief</h2>
+        <p id="summary" class="summary">…</p>
+        <p class="small muted" id="summary-model"></p>
+      </section>
+      <section id="changes" class="card">
+        <h2>What changed <span class="muted small" id="changes-vs"></span></h2>
+        <ul class="changes" id="changes-list"></ul>
+      </section>
+    </div>
+
+    <section id="snapshot">
+      <h2>Snapshot <span class="muted small" id="snapshot-meta"></span> <button class="info" data-g="vix" aria-label="Explain India VIX">i</button></h2>
+      <div class="tiles" id="tiles"></div>
+      <div class="grid2" id="pivots"></div>
+    </section>
+
+    <section id="heatmap-sec">
+      <h2>Nifty 50 heatmap <span class="muted small" id="heatmap-meta"></span> <button class="info" data-g="heatmap" aria-label="Explain the heatmap">i</button></h2>
+      <div class="card"><div id="heatmap" class="heatmap" role="img" aria-label="Nifty 50 heatmap"></div></div>
+    </section>
+
+    <section id="flows">
+      <h2>Money flows <span class="muted small">₹ crore, provisional</span> <button class="info" data-g="fii" aria-label="Explain FII and DII">i</button></h2>
+      <div class="grid2">
+        <div class="card" id="fii-cards"></div>
+        <div class="card"><h3>FII vs DII — daily net</h3><div class="chart"><canvas id="fii-chart"></canvas></div></div>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <h3>Flow calendar <span class="muted small">each square is a session — darker = bigger</span></h3>
+        <div class="calendars" id="flow-calendar"></div>
+      </div>
+      <div class="grid2">
+        <div class="card" id="poi-card"></div>
+        <div class="card"><h3>FII index futures — % long <button class="info" data-g="fiioi" aria-label="Explain FII positioning">i</button></h3><div class="chart"><canvas id="poi-chart"></canvas></div></div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h3>Delivery spikes, price up <span class="muted small">possible accumulation</span> <button class="info" data-g="delivery" aria-label="Explain delivery">i</button></h3><div id="accum"></div></div>
+        <div class="card"><h3>Delivery spikes, price down <span class="muted small">possible distribution</span></h3><div id="distrib"></div></div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h3>Top gainers <span class="muted small">Nifty 500</span></h3><div id="gainers"></div></div>
+        <div class="card"><h3>Top losers <span class="muted small">Nifty 500</span></h3><div id="losers"></div></div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h3>F&amp;O ban list <button class="info" data-g="ban" aria-label="Explain the ban list">i</button></h3><div id="ban"></div></div>
+        <div class="card"><h3>Results &amp; board meetings <span class="muted small">next 7 days</span></h3><div id="events"></div></div>
+      </div>
+    </section>
+
+    <section id="breadth">
+      <h2>Market breadth <span class="muted small">how many stocks are healthy, not just the index</span> <button class="info" data-g="breadth" aria-label="Explain breadth">i</button></h2>
+      <div class="grid2">
+        <div class="card" id="breadth-score"></div>
+        <div class="card"><h3>% of Nifty 500 above moving averages <button class="info" data-g="dma" aria-label="Explain moving averages">i</button></h3><div class="chart"><canvas id="breadth-chart"></canvas></div></div>
+      </div>
+    </section>
+
+    <section id="sectors">
+      <h2>Sector rotation <span class="muted small">vs Nifty 500</span> <button class="info" data-g="rrg" aria-label="Explain sector rotation">i</button></h2>
+      <div class="card">
+        <div class="rrg-head"><h3>Rotation chart <span class="muted small">each dot is a sector this week</span></h3>
+          <label class="small"><input type="checkbox" id="rrg-trails"> Show 4-week trails</label></div>
+        <div class="chart rrg"><canvas id="rrg-chart"></canvas></div>
+        <p class="small muted" id="rrg-note" style="margin:8px 0 0"></p>
+      </div>
+      <div class="quads" id="quads" style="margin-top:12px"></div>
+    </section>
+
+    <section id="options">
+      <h2>Options positioning <button class="info" data-g="pcr" aria-label="Explain PCR">i</button></h2>
+      <div class="grid2" id="oc"></div>
+    </section>
+
+    <section id="swing">
+      <h2>Swing screener <span class="muted small">for study only, not recommendations</span> <button class="info" data-g="swing" aria-label="Explain the swing screener">i</button></h2>
+      <div class="card"><p class="small muted" id="swing-meta"></p><div id="swing-table" class="scroll"></div></div>
+    </section>
+
+    <section id="actions">
+      <h2>Corporate actions <span class="muted small">splits, bonuses, demergers — price moves that are not gains or losses</span> <button class="info" data-g="corpaction" aria-label="Explain corporate actions">i</button></h2>
+      <div class="grid2">
+        <div class="card"><h3>Coming up <span class="muted small">next 45 days</span></h3><div id="ca-upcoming"></div></div>
+        <div class="card"><h3>Recent <span class="muted small">last 90 days</span>
+          <label class="small muted" style="float:right"><input type="checkbox" id="ca-all"> all stocks</label></h3><div id="ca-recent"></div></div>
+      </div>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <div class="chips" id="news-tags" role="toolbar" aria-label="Filter news"></div>
+      <ul class="news" id="news-list"></ul>
+      <p class="small muted" id="news-sources"></p>
+    </section>
+
+    <footer class="small muted">
+      Built from free public data: NSE archives &amp; APIs, Yahoo Finance, and public RSS feeds. Summary written by an
+      open-source model. For learning only, not investment advice.
+      <a href="https://github.com/Nishok-Rajkumar/market-dashboard">Source on GitHub</a>.
+    </footer>
+  </main>
+
+  <div id="pop" class="pop" role="dialog" aria-live="polite" hidden></div>
+</body>
+</html>
