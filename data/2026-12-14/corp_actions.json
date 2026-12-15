@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T20:17:47",
-  "from": "2026-09-15",
-  "to": "2027-01-28",
+  "generated_at": "2026-12-15T05:43:05",
+  "from": "2026-09-16",
+  "to": "2027-01-29",
   "effects": {
     "demerger": "Price drops by roughly the value of the business moved to the new company; holders get shares of that company.",
     "split": "Price is divided by the split ratio; you hold proportionally more shares. No change in value.",
@@ -12,16 +12,6 @@
     "restructuring": "Merger or scheme of arrangement; price and holdings can change, check the scheme terms."
   },
   "actions": [
-    {
-      "symbol": "CENTEXT",
-      "company": "Century Extrusions Limited",
-      "kind": "rights",
-      "subject": "Rights 3:8 @ Premium Rs 14/-",
-      "ex_date": "2026-09-15",
-      "upcoming": false,
-      "nifty500": false,
-      "effect": "New shares offered at a set price; the market price adjusts slightly if that price is below market."
-    },
     {
       "symbol": "TAALTECH",
       "company": "Taal Tech Limited",
@@ -43,16 +33,6 @@
       "effect": "1 free for every 1 held; price × 1/2 ≈ −50%"
     },
     {
-      "symbol": "KMSUGAR",
-      "company": "K.M.Sugar Mills Limited",
-      "kind": "demerger",
-      "subject": "Demerger",
-      "ex_date": "2026-10-01",
-      "upcoming": false,
-      "nifty500": false,
-      "effect": "Price drops by roughly the value of the business moved to the new company; holders get shares of that company."
-    },
-    {
       "symbol": "NATCOPHARM",
       "company": "Natco Pharma Limited",
       "kind": "rights",
@@ -63,14 +43,14 @@
       "effect": "New shares offered at a set price; the market price adjusts slightly if that price is below market."
     },
     {
-      "symbol": "BLSE",
-      "company": "BLS E-Services Limited",
-      "kind": "split",
-      "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
-      "ex_date": "2026-10-06",
+      "symbol": "KMSUGAR",
+      "company": "K.M.Sugar Mills Limited",
+      "kind": "demerger",
+      "subject": "Demerger",
+      "ex_date": "2026-10-01",
       "upcoming": false,
       "nifty500": false,
-      "effect": "1 share becomes 2; price ÷ 2"
+      "effect": "Price drops by roughly the value of the business moved to the new company; holders get shares of that company."
     },
     {
       "symbol": "VERANDA",
@@ -81,6 +61,16 @@
       "upcoming": false,
       "nifty500": false,
       "effect": "Price drops by roughly the value of the business moved to the new company; holders get shares of that company."
+    },
+    {
+      "symbol": "BLSE",
+      "company": "BLS E-Services Limited",
+      "kind": "split",
+      "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 5/- Per Share",
+      "ex_date": "2026-10-06",
+      "upcoming": false,
+      "nifty500": false,
+      "effect": "1 share becomes 2; price ÷ 2"
     },
     {
       "symbol": "BHAGYANGR",
@@ -103,8 +93,8 @@
       "effect": "1 share becomes 5; price ÷ 5"
     },
     {
-      "symbol": "MOLDTKPAC",
-      "company": "Mold-Tek Packaging Limited",
+      "symbol": "MOLDTECH",
+      "company": "Mold-Tek Technologies Limited",
       "kind": "bonus",
       "subject": "Bonus 1:1",
       "ex_date": "2026-10-09",
@@ -113,8 +103,8 @@
       "effect": "1 free for every 1 held; price × 1/2 ≈ −50%"
     },
     {
-      "symbol": "MOLDTECH",
-      "company": "Mold-Tek Technologies Limited",
+      "symbol": "MOLDTKPAC",
+      "company": "Mold-Tek Packaging Limited",
       "kind": "bonus",
       "subject": "Bonus 1:1",
       "ex_date": "2026-10-09",
