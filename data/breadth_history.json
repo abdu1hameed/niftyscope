@@ -208,5 +208,12 @@
   "zone": "HEALTHY",
   "pct_above_50dma": 59.8,
   "pct_above_200dma": 49.5
+ },
+ {
+  "date": "2026-12-14",
+  "score": 61.7,
+  "zone": "HEALTHY",
+  "pct_above_50dma": 60.0,
+  "pct_above_200dma": 49.9
  }
 ]
