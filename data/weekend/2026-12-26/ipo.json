@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:38:58",
+  "generated_at": "2026-12-27T22:11:59",
   "recent_days": 30,
   "errors": {},
   "ipos": [
@@ -946,36 +946,6 @@
       "issue_price": 245.0,
       "issue_size": "",
       "times_subscribed": null
-    },
-    {
-      "symbol": "CRYSTALCP",
-      "company": "Crystal Crop Protection Limited",
-      "sme": false,
-      "status": "listed",
-      "open": "2026-11-18",
-      "close": "2026-11-20",
-      "listing": "2026-11-26",
-      "price_band": "₹259–272",
-      "issue_price": 272.0,
-      "issue_size": "",
-      "times_subscribed": null,
-      "structure": "fresh + OFS",
-      "lot": 55,
-      "industry": "Pesticides & Agrochemicals",
-      "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_CRYSTALCP.zip",
-      "subscription": {
-        "qib": 15.47,
-        "nii": 37.7,
-        "retail": 9.28,
-        "total": 17.07
-      },
-      "subscription_as_of": "20-Nov-2026 19:00:00",
-      "listing_open": 278.0,
-      "listing_close": 277.85,
-      "listing_gain_pct": 2.2,
-      "last_close": 199.79,
-      "last_close_date": "2026-12-25",
-      "since_issue_pct": -26.5
     }
   ]
 }
