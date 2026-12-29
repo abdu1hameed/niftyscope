@@ -4,73 +4,80 @@
   "snapshot": [
     {
       "name": "Nifty 50",
-      "last": 25280.4,
-      "date": "2026-12-24",
-      "chg_1d_pct": -0.96,
-      "chg_5d_pct": -1.48
+      "last": 25390.65,
+      "date": "2026-12-28",
+      "chg_1d_pct": 0.44,
+      "chg_5d_pct": -1.31
     },
     {
       "name": "Bank Nifty",
-      "last": 62977.1,
-      "date": "2026-12-24",
-      "chg_1d_pct": -0.02,
-      "chg_5d_pct": -0.95
+      "last": 63391.75,
+      "date": "2026-12-28",
+      "chg_1d_pct": 0.66,
+      "chg_5d_pct": -0.81
     },
     {
       "name": "India VIX",
-      "last": 12.66,
-      "date": "2026-12-24",
-      "chg_1d_pct": -3.14,
-      "chg_5d_pct": -10.59
+      "last": 12.95,
+      "date": "2026-12-28",
+      "chg_1d_pct": 2.29,
+      "chg_5d_pct": -3.29
     },
     {
       "name": "Nifty 500",
-      "last": 23664.05,
-      "date": "2026-12-24",
-      "chg_1d_pct": -0.9,
-      "chg_5d_pct": -1.52
+      "last": 23737.3,
+      "date": "2026-12-28",
+      "chg_1d_pct": 0.31,
+      "chg_5d_pct": -1.6
     },
     {
       "name": "USD-INR",
-      "last": 93.48,
+      "last": 92.84,
       "date": "2026-12-28",
-      "chg_1d_pct": 0.68,
-      "chg_5d_pct": 1.28
+      "chg_1d_pct": -0.01,
+      "chg_5d_pct": 0.59
+    },
+    {
+      "name": "Brent crude ($)",
+      "last": 88.82,
+      "date": "2026-12-28",
+      "chg_1d_pct": -2.18,
+      "chg_5d_pct": -1.33
     },
     {
       "name": "Gold ($)",
-      "last": 3597.0,
+      "last": 3621.7,
       "date": "2026-12-28",
-      "chg_1d_pct": -1.36,
-      "chg_5d_pct": -2.2
+      "chg_1d_pct": -0.69,
+      "chg_5d_pct": -1.53
     },
     {
       "name": "S&P 500 fut",
-      "last": 7477.25,
+      "last": 7478.75,
       "date": "2026-12-28",
-      "chg_1d_pct": -0.23,
-      "chg_5d_pct": 3.63
+      "chg_1d_pct": -0.21,
+      "chg_5d_pct": 3.65
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 28139.5,
+      "last": 28201.25,
       "date": "2026-12-28",
-      "chg_1d_pct": -0.47,
-      "chg_5d_pct": 2.81
+      "chg_1d_pct": -0.25,
+      "chg_5d_pct": 3.03
     },
     {
       "name": "Nikkei 225",
-      "last": 60245.04,
-      "date": "2026-12-25",
-      "chg_1d_pct": -0.61,
-      "chg_5d_pct": -0.39
+      "last": 60563.83,
+      "date": "2026-12-29",
+      "chg_1d_pct": 1.03,
+      "chg_5d_pct": -0.74
     },
     {
       "name": "Hang Seng",
-      "last": 22697.41,
-      "date": "2026-12-24",
-      "chg_1d_pct": 0.46,
-      "chg_5d_pct": 3.77
+      "last": 22618.65,
+      "date": "2026-12-29",
+      "chg_1d_pct": 1.05,
+      "chg_5d_pct": 1.82
     }
   ],
   "fii_dii": {
@@ -382,5 +389,6 @@
       "symbol": "PATANJALI",
       "purpose": "Buyback"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-29T08:30:19+05:30"
 }
