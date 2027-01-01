@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2027-01-01T02:54:05+05:30",
-  "mode": "full",
+  "updated_at": "2027-01-01T08:30:19+05:30",
+  "mode": "morning",
   "steps": {
     "pulse": {
       "ok": true
@@ -40,6 +40,9 @@
       "ok": true
     },
     "summary": {
+      "ok": true
+    },
+    "snapshot": {
       "ok": true
     }
   }
